@@ -1,0 +1,6 @@
+@ConnectFour.API_HostAddress = http://localhost:5255
+
+GET {{ConnectFour.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
